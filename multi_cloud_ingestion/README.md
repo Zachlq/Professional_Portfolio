@@ -2,7 +2,12 @@
 
 ## Business Problem
 
-Mediasure is an ad tech vendor that records ad impressions/revenue for our company’s digital properties. Unlike many of our partners, Mediasure does not serve data via REST API. Instead, it makes data queryable through a BigQuery connection (accessed by the Google Cloud API). Our enterprise warehouse is Snowflake, so there will have to be a pipeline built from BigQuery into our ecosystem.
+Mediasure is an ad tech vendor that records ad impressions/revenue for our company’s digital properties. Mediasure serves data from two sources:
+
+- REST API
+- BigQuery tables (via the BigQuery API)
+
+While convenient, the REST API has been unreliable and has served inaccurate data in the past. Therefore, the team has decided to pursue the BigQuery option. The catch? Our enterprise database is Snowflake so this will be a true multicloud ingestion, traversing the space between the GCP and AWS ecosystems. 
 
 ## Constraints
 
