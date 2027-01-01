@@ -30,7 +30,7 @@ The following measures are taken to handle recency and deduplication.
 
 ## Diagram
 
-![Multi-Cloud Architecture Diagram](./proj_1_diagram.png)
+![Multi-Cloud Architecture Diagram](docs/proj_1_diagram.png)
 
 ## Tradeoffs 
 
